@@ -1,0 +1,6 @@
+{
+  "name": "L'Ère de l'Intelligence Artificielle",
+  "description": "Présentation interactive en 10 écrans sur l'Intelligence Artificielle, calibrée pour un oral de moins de 10 minutes avec mode présentateur intégré.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
